@@ -1,0 +1,214 @@
+[26/12/2026 00:50] Amar arab: <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة الأستاذ أعمر أعراب | Amar maths Pro</title>
+  <style>
+    :root {
+      --navy: #0c1f3f;
+      --navy-2: #163363;
+      --gold: #d4a63a;
+      --gold-light: #f3d685;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #1b2432;
+      --muted: #5a687a;
+      --border: #dfe6f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--navy), var(--navy-2));
+      color: #fff;
+      padding: 28px 18px;
+      border-bottom: 4px solid var(--gold);
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.75rem; color: var(--gold-light); }
+    header p { margin: 0; color: #e8eef8; font-size: 0.98rem; }
+    .container { max-width: 1020px; margin: 24px auto; padding: 0 16px; }
+    .filters {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      justify-content: center; margin-bottom: 20px;
+    }
+    .filters button {
+      border: 1px solid var(--navy-2);
+      background: #fff; color: var(--navy);
+      padding: 8px 14px; border-radius: 999px;
+      cursor: pointer; font-weight: 600;
+    }
+    .filters button.active, .filters button:hover {
+      background: var(--navy); color: var(--gold-light);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 18px;
+      box-shadow: 0 6px 18px rgba(12, 31, 63, 0.05);
+    }
+    .card h2 { margin: 0 0 8px; font-size: 1.15rem; color: var(--navy); }
+    .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.94rem; }
+    .badge {
+      display: inline-block; font-size: 0.8rem;
+      background: #eef3fb; color: var(--navy-2);
+      padding: 3px 10px; border-radius: 8px; font-weight: 700;
+    }
+    .panel {
+      margin-top: 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .panel h3 { margin: 0 0 10px; color: var(--navy); }
+    .hint-box {
+      background: #fff9e8; border: 1px solid var(--gold);
+      border-radius: 10px; padding: 12px 14px; margin-top: 10px;
+    }
+    .btn {
+      background: var(--navy); color: #fff; border: none;
+      padding: 9px 15px; border-radius: 8px; cursor: pointer; font-weight: 600;
+    }
+    .btn.gold { background: var(--gold); color: var(--navy); }
+    .calc-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .calc-row input, .calc-row select {
+      padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 34px; padding: 18px;
+      text-align: center; color: var(--muted); font-size: 0.9rem;
+      border-top: 1px solid var(--border); background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>منصة الأستاذ أعمر أعراب — Amar maths Pro</h1>
+    <p>سلسلة التميز في الرياضيات • أكاديمية الرياضيات للتعليم المتوسط (1AM – 4AM) والتحضير لشهادة BEM</p>
+  </header>
+
+  <main class="container">
+    <div class="filters" role="tablist" aria-label="تصفية المستويات">
+      <button class="active" data-filter="all">الكل</button>
+      <button data-filter="1am">1AM</button>
+      <button data-filter="2am">2AM</button>
+      <button data-filter="3am">3AM</button>
+      <button data-filter="4am">4AM</button>
+      <button data-filter="bem">أرشيف BEM</button>
+    </div>
+
+    <section class="grid" id="cardsGrid">
+      <article class="card" data-level="1am">
+        <span class="badge">السنة الأولى متوسط</span>
+        <h2>ملخصات الدروس والهندسة</h2>
+        <p>مفاهيم أساسية، التناظر المحوري، والتمارين التدريجية مع بطاقات المراجعة.</p>
+[26/12/2026 00:50] Amar arab: </article>
+      <article class="card" data-level="2am">
+        <span class="badge">السنة الثانية متوسط</span>
+        <h2>التناظر المركزي والمساحات</h2>
+        <p>تحديات الهندسة وحساب المساحات والمدد والكسور بنهج تدرجي.</p>
+      </article>
+      <article class="card" data-level="3am">
+        <span class="badge">السنة الثالثة متوسط</span>
+        <h2>المثلث القائم وجيب تمام زاوية</h2>
+        <p>ملخصات الانسحاب، المثلثات، وتطبيقات الجيب تمام دون خلط المفاهيم.</p>
+      </article>
+      <article class="card" data-level="4am">
+        <span class="badge">السنة الرابعة متوسط</span>
+        <h2>التحليل والنشر والجذور والقواسم</h2>
+        <p>محاور أساسية في الحساب الحرفي والهندسة استعداداً للامتحان الرسمي.</p>
+      </article>
+      <article class="card" data-level="bem">
+        <span class="badge">شهادة التعليم المتوسط</span>
+        <h2>بنك مواضيع BEM (2007 – 2026)</h2>
+        <p>فهرس منظم للمسائل النموذجية والبطاقات المرجعية للمراجعة النهائية.</p>
+      </article>
+      <article class="card" data-level="bem">
+        <span class="badge">الرياضيات والمتعة</span>
+        <h2>بطاقات التحدي وCasse-tête</h2>
+        <p>ألغاز منطقية وهندسية لتنمية التفكير الرياضي لدى التلاميذ.</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h3>تلميحات تدريجية لحل التمارين</h3>
+      <p>اضغط لعرض تلميح متدرج يساعد التلميذ على الانطلاق دون كشف الحل مباشرة.</p>
+      <button class="btn gold" id="hintBtn">عرض التلميح (1 / 3)</button>
+      <div class="hint-box" id="hintBox">ابدأ بتحديد المعطيات والرموز الهندسية بدقة قبل اختيار القاعدة.</div>
+    </section>
+
+    <section class="panel">
+      <h3>مختبر حساب سريع (PGCD / مساحة مستطيل)</h3>
+      <div class="calc-row">
+        <input type="number" id="numA" value="12" min="1" aria-label="العدد الأول" />
+        <select id="opSelect" aria-label="العملية">
+          <option value="pgcd">PGCD (القاسم المشترك الأكبر)</option>
+          <option value="rect">مساحة مستطيل (الطول × العرض)</option>
+        </select>
+        <input type="number" id="numB" value="8" min="1" aria-label="العدد الثاني" />
+        <button class="btn" id="calcBtn">احسب</button>
+        <strong id="calcResult">النتيجة: 4</strong>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    الأستاذ أعمر أعراب • Amar maths Pro • يُربط مع Google Sites عبر GitHub Pages وGoogle Drive للملفات الثقيلة.
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filters button');
+    const cards = document.querySelectorAll('#cardsGrid .card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          card.style.display = (filter === 'all' || card.dataset.level === filter) ? '' : 'none';
+        });
+      });
+    });
+
+    const hints = [
+      'التلميح 1/3: ابدأ بتحديد المعطيات والرموز الهندسية بدقة قبل اختيار القاعدة.',
+      'التلميح 2/3: افصل الشكل المركب إلى أشكال مألوفة (مستطيل، مثلث، نصف قرص).',
+      'التلميح 3/3: تحقق من تطابق الوحدات ثم اكتب النتيجة بالقيمة المضبوطة والتقريبية.'
+    ];
+    let hintIndex = 0;
+    const hintBtn = document.getElementById('hintBtn');
+    const hintBox = document.getElementById('hintBox');
+    hintBtn.addEventListener('click', () => {
+      hintIndex = (hintIndex + 1) % hints.length;
+      hintBox.textContent = hints[hintIndex];
+      hintBtn.textContent = عرض التلميح (${hintIndex + 1} / ${hints.length});
+    });
+
+    function gcd(a, b) {
+      let x = Math.abs(a), y = Math.abs(b);
+      while (y !== 0) { [x, y] = [y, x % y]; }
+      return x;
+    }
+    document.getElementById('calcBtn').addEventListener('click', () => {
+      const a = Number(document.getElementById('numA').value) || 0;
+      const b = Number(document.getElementById('numB').value) || 0;
+      const op = document.getElementById('opSelect').value;
+      const res = op === 'pgcd' ? gcd(a, b) : a * b;
+      document.getElementById('calcResult').textContent = النتيجة: ${res};
+    });
+  </script>
+</bo
